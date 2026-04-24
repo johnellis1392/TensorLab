@@ -1,0 +1,6 @@
+{
+  "name": "The Tensor Lab",
+  "description": "An interactive arcade for mastering AI and Machine Learning through gameplay. Features challenges in tensor operations, backpropagation, transformers, and diffusion models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
